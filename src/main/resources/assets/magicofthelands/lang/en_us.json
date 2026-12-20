@@ -3,5 +3,8 @@
   "item.magicofthelands.empty_card": "Empty Card",
 
   "block.magicofthelands.paper_block": "Paper Block",
-  "block.magicofthelands.mana_block": "Block of Mana"
+  "block.magicofthelands.mana_block": "Block of Mana",
+
+  "creativetab.magicofthelands.items": "Magic of the Lands Items",
+  "creativetab.magicofthelands.blocks": "Magic of the Lands Blocks"
 }
