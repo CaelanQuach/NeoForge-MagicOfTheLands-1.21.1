@@ -1,6 +1,7 @@
 package com.lpcodes.magicofthelands;
 
 import com.lpcodes.magicofthelands.item.ModItems;
+import com.lpcodes.magicofthelands.block.ModBlocks;
 import org.slf4j.Logger;
 
 import com.mojang.logging.LogUtils;
@@ -53,6 +54,7 @@ public class MagicOfTheLands {
 
 
         ModItems.register(modEventBus);
+        ModBlocks.register(modEventBus);
 
 
         // Register the item to a creative tab
@@ -71,6 +73,10 @@ public class MagicOfTheLands {
         if(event.getTabKey() == CreativeModeTabs.INGREDIENTS){
             event.accept(ModItems.DECKBOX);
             event.accept(ModItems.EMPTYCARD);
+        }
+        if(event.getTabKey() == CreativeModeTabs.BUILDING_BLOCKS){
+            event.accept(ModBlocks.PAPER_BLOCK);
+            event.accept(ModBlocks.MANA_BLOCK);
         }
     }
 

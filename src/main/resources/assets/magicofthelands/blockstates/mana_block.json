@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "magicofthelands:block/mana_block"
+    }
+  }
+}

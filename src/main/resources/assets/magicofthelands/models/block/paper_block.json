@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "magicofthelands:block/paper_block_top",
+    "bottom": "magicofthelands:block/paper_block_top",
+    "side": "magicofthelands:block/paper_block_side"
+  }
+}

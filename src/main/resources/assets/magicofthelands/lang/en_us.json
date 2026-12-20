@@ -1,4 +1,7 @@
 {
   "item.magicofthelands.deck_box": "Deck Box",
-  "item.magicofthelands.empty_card": "Empty Card"
+  "item.magicofthelands.empty_card": "Empty Card",
+
+  "block.magicofthelands.paper_block": "Paper Block",
+  "block.magicofthelands.mana_block": "Block of Mana"
 }
